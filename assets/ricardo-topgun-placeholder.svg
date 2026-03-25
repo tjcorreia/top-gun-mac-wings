@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1250" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder Top Gun Mac Wings</title>
+  <desc id="desc">Placeholder para substituir pela foto do Ricardo Maçarico.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#92d8ff"/>
+      <stop offset="45%" stop-color="#2d6ba7"/>
+      <stop offset="100%" stop-color="#091425"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="30%" cy="20%" r="35%">
+      <stop offset="0%" stop-color="#ffd38d" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ff8d32" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1250" fill="url(#sky)"/>
+  <rect width="900" height="1250" fill="url(#sun)"/>
+  <path d="M120 930c50-210 190-330 330-330s280 120 330 330" fill="#122847" opacity="0.9"/>
+  <circle cx="450" cy="430" r="145" fill="#18375d" opacity="0.95"/>
+  <g fill="#fff1d2" font-family="Arial Black, Impact, sans-serif" text-anchor="middle">
+    <text x="450" y="110" font-size="54">METE A FOTO EM</text>
+    <text x="450" y="175" font-size="54">assets/ricardo-topgun.jpg</text>
+    <text x="450" y="1050" font-size="120" letter-spacing="4">TOP GUN</text>
+    <text x="450" y="1160" font-size="128" letter-spacing="4">MAC WINGS</text>
+  </g>
+</svg>
