@@ -1,17 +1,14 @@
 # TOP GUN - MAC WINGS
 
-Poster estático com estética inspirada em capas clássicas de filme de aviação/ação.
+Poster estático que mostra apenas a imagem final do cartaz.
 
-## Como usar a foto
+## Live
 
-Guarda a foto do Ricardo nesta pasta com este nome:
+- Pagina publica: `https://tjcorreia.github.io/top-gun-mac-wings/`
+- QR code: `assets/qr-mac-t.png`
 
-- `assets/ricardo-topgun.jpg`
+## Ficheiros principais
 
-A página aplica o tratamento visual por CSS:
-
-- recorte de poster
-- gradação azul/laranja
-- contraste e tom cinematográfico
-
-Enquanto a foto não existir, aparece o placeholder.
+- `index.html`
+- `assets/top-gun-mac-wings-poster.png`
+- `assets/qr-mac-t.png`

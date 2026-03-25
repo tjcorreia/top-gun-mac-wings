@@ -1,1 +1,4 @@
 .DS_Store
+.build-generate-qr
+.swift-module-cache/
+assets/qr-mac-t-base.png
